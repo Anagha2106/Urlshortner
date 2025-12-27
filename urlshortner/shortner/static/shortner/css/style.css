@@ -1,0 +1,218 @@
+/* -------- COMMON -------- */
+*{
+  box-sizing:border-box;
+}
+body{
+  margin:0;
+  font-family: "Poppins", sans-serif;
+  color:white;
+}
+
+/* =========================================
+ INDEX PAGE (Homepage)
+========================================= */
+.index-body{
+  background: radial-gradient(circle at 10% 20%, #001A33 0%, #001F3F 35%, #002D62 70%, #003A8C 100%);
+}
+
+/* HEADER */
+.header{
+  text-align:center;
+  margin-top:50px;
+}
+.header h1{
+  font-size:42px;
+  letter-spacing:1px;
+  margin-bottom:10px;
+}
+.header span{
+  color:#4dd0ff;
+}
+.header p{
+  font-size:15px;
+  opacity:.8;
+}
+
+/* MAIN CARD */
+.container{
+  max-width:850px;
+  margin:60px auto;
+  padding:45px;
+  background: rgba(255,255,255,0.08);
+  border-radius:25px;
+  backdrop-filter: blur(15px);
+  box-shadow:0 0 25px rgba(0,0,0,.7);
+}
+
+/* FORM */
+.label{
+  font-size:15px;
+  margin-bottom:6px;
+  display:block;
+  opacity:.9;
+}
+.input-box{
+  width:100%;
+  padding:14px 16px;
+  border-radius:12px;
+  outline:none;
+  border:none;
+  font-size:15px;
+  background:#ffffffdf;
+  transition:.3s;
+}
+.input-box:focus{
+  outline: none;
+  box-shadow: none;
+  background:#fff;
+}
+input[type="password"]:focus{
+  outline:none;
+  box-shadow:0 0 12px rgba(152, 172, 188, 0.9);
+}
+.form-group{
+  margin-bottom:18px;
+}
+.btn-wrap{
+  margin-top:10px;
+  display:flex;
+  justify-content:center;
+}
+button{
+  width:180px;
+  padding:14px;
+  border-radius:12px;
+  border:none;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  background:#009aff;
+  color:white;
+  transition:.25s;
+}
+
+/* RESULT */
+.result{
+  margin-top:35px;
+  text-align:center;
+  background:rgba(255,255,255,.08);
+  padding:25px;
+  border-radius:18px;
+}
+.result a{
+  color:#4dd0ff;
+  font-size:18px;
+  font-weight:700;
+}
+.qr{
+  width:190px;
+  height:190px;
+  margin-top:18px;
+  background:white;
+  padding:10px;
+  border-radius:12px;
+}
+button:hover{
+  background:#0071d4;
+  transform:translateY(-1px);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  margin:35px 0 50px;
+  opacity:.6;
+  letter-spacing:1px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .container{
+    margin:30px 18px;
+    padding:30px;
+  }
+  .header h1{
+    font-size:32px;
+  }
+}
+
+/* =========================================
+ PASSWORD PAGE
+========================================= */
+.password-body{
+  background: radial-gradient(circle at top, #004d99, #001a33 60%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  width: 380px;
+  padding: 35px 30px 40px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 0 40px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+.box h2 {
+  margin: 0 0 15px;
+  font-weight: 600;
+  letter-spacing: .5px;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: .8;
+  margin-bottom: 20px;
+}
+
+input, button {
+  box-sizing: border-box;
+  display: block;
+}
+
+.box input {
+  width: 100%;
+  padding: 12px 13px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.9);
+  font-size: 14px;
+}
+
+.box button {
+  margin-top: 18px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #007bff, #0057d9);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.box button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #4099ff, #007bff);
+  box-shadow: 0 6px 18px rgba(0,123,255,0.3);
+}
+
+.error {
+  margin-top: 12px;
+  color: #ff6b6b;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.note {
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: .7;
+}

@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BlueShort — URL Created</title>
+
+<link rel="stylesheet" href="{% static 'shortner/css/style.css' %}">
+</head>
+
+<body class="index-body">
+
+<div class="header">
+  <h1>Welcome to <span>BlueShort</span></h1>
+  <p>Your URL has been shortened!</p>
+</div>
+
+<div class="container">
+
+<div class="result">
+  <h3>Your Short URL</h3>
+  <a href="{{ short_url }}" target="_blank">{{ short_url }}</a>
+
+  <h3>Your QR Code</h3>
+  <img class="qr" src="data:image/png;base64,{{ qr_image }}">
+</div>
+
+{% url 'index' as index_url %}
+<div class="btn-wrap" style="margin-top: 20px;">
+  <button onclick="window.location.href='{{ index_url }}'">Create Another URL</button>
+</div>
+
+
+</div>
+
+<footer>
+  BlueShort • Minimal • Secure • Powerful
+</footer>
+
+</body>
+</html>
